@@ -1,3 +1,10 @@
+---
+title: "The Precedence of Entropy"
+layout: default
+permalink: /
+description: "A dark mythological saga by Mark H. Eitniear — official site for The Precedence of Entropy."
+---
+
 # The Precedence of Entropy
 
 **A dark mythological saga by Mark H. Eitniear**
